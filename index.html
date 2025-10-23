@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JBS Dev · Sequence Builder (Contacts · Locked)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>JBS Dev · Sequence Builder</h1>
+    <div class="actions">
+      <button id="btn-export-md" title="Export a final Markdown version from selected options & comments">Export Final (MD)</button>
+      <button id="btn-export-json" title="Export all current data (comments, selections)">Export Data (JSON)</button>
+      <label class="filelike">
+        Import Data (JSON)
+        <input type="file" id="import-json" accept=".json,application/json">
+      </label>
+    </div>
+  </header>
+
+  <div id="banner" role="status" aria-live="polite">
+    <span class="lock">Contacts locked</span>
+    <span id="banner-count">25 contacts</span>
+    <span class="dot">•</span>
+    <span id="banner-updated">Updated: 2025-10-23</span>
+  </div>
+
+  <main>
+    <aside id="sidebar">
+      <section class="panel instructions">
+        <h2>Soft Launch · Exact Contacts (Locked)</h2>
+        <p class="sub">This sequence is scoped to the bundled contact list. Replacement is disabled to keep everyone aligned. Messaging remains flexible — collaborate on copy, choose A/B subjects, and address objections below.</p>
+        <ol>
+          <li><strong>Lead List</strong> → Review the preloaded contacts. Use search to filter. Add notes under <em>Lead Criteria Comments</em>.</li>
+          <li><strong>Sequence Steps</strong> → For each step, choose one option and leave comments. For email steps, select <strong>Subject A/B</strong>.</li>
+          <li><strong>One selection per step</strong> → We’ll finalize copy after comments.</li>
+          <li><strong>Export</strong> → Use <em>Export Final (MD)</em> to generate the version that reflects selections, subject choices, and comments.</li>
+          <li><strong>Save/Load</strong> → Use <em>Export Data (JSON)</em> to back up or share your work; re-import to restore.</li>
+        </ol>
+        <details class="settings">
+          <summary>Team Settings</summary>
+          <label>Team <input id="team-name" placeholder="e.g., BD - South"></label>
+          <label>Owner <input id="owner-name" placeholder="Your name"></label>
+        </details>
+      </section>
+
+      <section class="panel">
+        <h2>Sequence</h2>
+        <ol id="steps-list"></ol>
+      </section>
+    </aside>
+
+    <section id="content">
+      <section class="panel">
+        <h2>0 · Lead List</h2>
+        <p>Contacts are <strong>preloaded</strong> from <code>contacts.csv</code>. Parsing is local and client-side.</p>
+        <div class="lead-tools">
+          <span id="lead-count" class="pill">—</span>
+          <input id="lead-search" placeholder="Search contacts..." aria-label="Search contacts">
+          <button id="btn-export-leads">Export Filtered (CSV)</button>
+        </div>
+        <div id="lead-table-wrap">
+          <table id="lead-table" aria-label="Contacts table">
+            <thead id="lead-thead"></thead>
+            <tbody id="lead-tbody"></tbody>
+          </table>
+        </div>
+        <div class="comment-block">
+          <h3>Lead Criteria Comments</h3>
+          <textarea id="lead-comments" placeholder="Notes/questions about targeting, filters, ICP..."></textarea>
+        </div>
+      </section>
+
+      <section id="step-detail" class="panel">
+        <h2 id="step-title">Select a sequence step</h2>
+        <div id="step-body"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <small>Contacts locked · Client-side app · Ready for GitHub Pages</small>
+  </footer>
+
+  <script>
+    window.PREFERRED_HEADERS = {headers: ["First Name", "Last Name", "Email", "Company", "Job Title", "LinkedIn URL", "Industry", "City", "State", "Country"]};
+    window.LAST_UPDATED = "2025-10-23";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

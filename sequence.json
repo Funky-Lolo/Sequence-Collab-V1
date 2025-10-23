@@ -1,0 +1,176 @@
+{
+  "name": "Sequence 01 - Finance (Contacts Locked \u00b7 A/B + Objections)",
+  "version": "1.4.0",
+  "steps": [
+    {
+      "key": "I",
+      "title": "First Email",
+      "description": "Pick one email opener for Day 1 (choose Subject A/B).",
+      "options": [
+        {
+          "id": "email1_opt1",
+          "type": "Email",
+          "label": "Email 1 - Option 1 (Legacy bottlenecks?)",
+          "subject_a": "Legacy bottlenecks?",
+          "subject_b": "Modernizing legacy systems",
+          "primary_objection": "Concern about bandwidth to support a vendor; clarify we align to their team\u2019s cadence and stack to reduce lift.",
+          "copy": "Hi {{first_name}},\nMany financial organizations are still slowed by legacy systems that make lending, reporting, and compliance harder than they should be.\nWe\u2019ve helped banks and insurers modernize core platforms, automate underwriting, and improve visibility across data systems.\nOur teams are U.S.-based and align with each client\u2019s structure, stack, and priorities to deliver on time and on budget.\nWould it make sense to connect briefly and see what {{company}} is working on this quarter?"
+        },
+        {
+          "id": "email1_opt2",
+          "type": "Email",
+          "label": "Email 1 - Option 2 (Faster decisions?)",
+          "subject_a": "Faster decisions?",
+          "subject_b": "Cut review cycles with AI",
+          "primary_objection": "Skepticism around AI hype; emphasize pragmatic use-cases tied to accuracy, compliance, and measurable cycle-time gains.",
+          "copy": "Hi {{first_name}},\nWe partner with financial institutions to modernize systems and apply AI and automation to improve accuracy, speed, and compliance.\nFrom risk assessment and loan platforms to analytics dashboards, we\u2019ve helped teams make faster, data-driven decisions.\nJBS Dev is pragmatic, flexible, and focused on outcomes, not overengineering.\nWhen\u2019s a good time this week or next to exchange ideas on where {{company}} is heading with its tech initiatives?"
+        },
+        {
+          "id": "email1_opt3",
+          "type": "Email",
+          "label": "Email 1 - Option 3 (Modern finance tools)",
+          "subject_a": "Modern finance tools",
+          "subject_b": "Upgrade core apps without disruption",
+          "primary_objection": "Risk of disruption to current operations; note phased delivery, clear SLAs, and minimal change management burden.",
+          "copy": "Hi {{first_name}},\nAt JBS Dev, we help financial and insurance groups transform aging systems into scalable, secure, cloud-native applications that drive efficiency and growth.\nOur work often includes automating underwriting, merging legacy apps, and building predictive analytics tools that turn data into action.\nWe tailor every engagement around each client\u2019s goals and internal capacity.\nWould you be open to a short discussion about how we might support {{company}}\u2019s upcoming projects?"
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "Calls",
+      "description": "Pair any intro with one of the follow-up questions.",
+      "options": [
+        {
+          "id": "call_intro1",
+          "type": "Call",
+          "label": "Intro Option 1 (neutral and direct)",
+          "copy": "Following up on an email I sent you \u2014 I\u2019m with JBS Dev, a US-based engineering team that helps financial institutions modernize core systems, automate workflows, and integrate AI to improve accuracy and speed.\n\nFollow-Up Questions (use any):\n\u2022 What technology or data initiatives are you most focused on improving right now?\n\u2022 Where are you seeing the biggest friction or gaps in your current systems or workflows?\n\u2022 What projects have been hardest to push forward because of tech or resource constraints?\n\u2022 How are you approaching modernization or AI internally \u2014 building in-house or partnering externally?\n\u2022 What\u2019s on your radar this year that could benefit from automation or improved data visibility?"
+        },
+        {
+          "id": "call_intro2",
+          "type": "Call",
+          "label": "Intro Option 2 (value-focused)",
+          "copy": "Following up on an email I sent you \u2014 I\u2019m with JBS Dev, we work with banks, lenders, and insurers to modernize tech stacks, streamline credit and data processes, and build secure, scalable cloud platforms.\n\nFollow-Up Questions (use any):\n\u2022 What technology or data initiatives are you most focused on improving right now?\n\u2022 Where are you seeing the biggest friction or gaps in your current systems or workflows?\n\u2022 What projects have been hardest to push forward because of tech or resource constraints?\n\u2022 How are you approaching modernization or AI internally \u2014 building in-house or partnering externally?\n\u2022 What\u2019s on your radar this year that could benefit from automation or improved data visibility?"
+        },
+        {
+          "id": "call_intro3",
+          "type": "Call",
+          "label": "Intro Option 3 (conversational and flexible)",
+          "copy": "Following up on an email I sent you \u2014 I\u2019m with JBS Dev, we help financial organizations close technology gaps by supporting modernization and AI initiatives that internal teams don\u2019t always have bandwidth for.\n\nFollow-Up Questions (use any):\n\u2022 What technology or data initiatives are you most focused on improving right now?\n\u2022 Where are you seeing the biggest friction or gaps in your current systems or workflows?\n\u2022 What projects have been hardest to push forward because of tech or resource constraints?\n\u2022 How are you approaching modernization or AI internally \u2014 building in-house or partnering externally?\n\u2022 What\u2019s on your radar this year that could benefit from automation or improved data visibility?"
+        }
+      ]
+    },
+    {
+      "key": "III",
+      "title": "LinkedIn 1 \u00b7 Connection",
+      "description": "Pick one short connection request.",
+      "options": [
+        {
+          "id": "li1_opt1",
+          "type": "LinkedIn",
+          "label": "Connection Request 1",
+          "primary_objection": "Low perceived relevance; lead with initiatives and a short, optional call to share examples.",
+          "copy": "Hi {{first_name}}, I\u2019d love to connect if you\u2019re open to discussing your current technology initiatives and seeing whether there\u2019s any way we can support. Let\u2019s connect."
+        },
+        {
+          "id": "li1_opt2",
+          "type": "LinkedIn",
+          "label": "Connection Request 2",
+          "primary_objection": "Time sensitivity; keep it light and optional, no hard pitch.",
+          "copy": "Hi {{first_name}}, reaching out to connect and learn more about what your team is focusing on right now in digital or data modernization. Would love to see if there\u2019s a fit to help."
+        },
+        {
+          "id": "li1_opt3",
+          "type": "LinkedIn",
+          "label": "Connection Request 3",
+          "primary_objection": "General outreach fatigue; focus on exchanging ideas and relevance to their function.",
+          "copy": "Hi {{first_name}}, always looking to exchange ideas with finance leaders improving systems and data efficiency. Would love to connect and learn about what you\u2019re building."
+        }
+      ]
+    },
+    {
+      "key": "IV",
+      "title": "Email Follow-Ups",
+      "description": "Select one reply-style follow-up (threads in inbox). Choose Subject A/B.",
+      "options": [
+        {
+          "id": "fu_opt1",
+          "type": "Email",
+          "label": "Follow-Up 1 (Very short / thread reply)",
+          "subject_a": "Re: Faster decisions?",
+          "subject_b": "Re: Quick follow-up",
+          "primary_objection": "Email got buried or looks generic; keep it minimal and ask a simple next step.",
+          "copy": "Hi {{first_name}},\nJust wanted to check if you had a chance to see my previous note.\nWould it make sense to connect briefly to discuss what you\u2019re focusing on this quarter?"
+        },
+        {
+          "id": "fu_opt2",
+          "type": "Email",
+          "label": "Follow-Up 2 (Simple, conversational)",
+          "subject_a": "Re: Faster decisions?",
+          "subject_b": "Re: Modernization/AI this quarter",
+          "primary_objection": "Not sure if it\u2019s on their roadmap; tie back to current common initiatives and keep it optional.",
+          "copy": "Hi {{first_name}},\nFollowing up on my earlier note about system modernization and AI in finance.\nWe\u2019ve helped several institutions streamline risk and lending operations and I was curious if that\u2019s something on your radar right now."
+        },
+        {
+          "id": "fu_opt3",
+          "type": "Email",
+          "label": "Follow-Up 3 (Adds gentle value)",
+          "subject_a": "Re: Faster decisions?",
+          "subject_b": "Re: Cut review cycles",
+          "primary_objection": "Worried about effort vs. payoff; hint at outcomes (speed, fewer manual cycles) and offer examples.",
+          "copy": "Hi {{first_name}},\nJust circling back in case my first email got buried.\nWe\u2019ve been seeing a lot of interest from finance groups using AI to improve decision speed and reduce manual review cycles.\nIf that\u2019s an area you\u2019re exploring, I\u2019d be happy to share how teams we\u2019ve worked with made it happen efficiently.\nWould next week be a bad time to connect for a few minutes?"
+        }
+      ]
+    },
+    {
+      "key": "V",
+      "title": "Calls (2nd Round)",
+      "description": "Placeholder for subsequent call blocks.",
+      "options": [
+        {
+          "id": "call3",
+          "type": "Call",
+          "label": "Call 3 (5 min)",
+          "primary_objection": "Not ready for a full meeting; offer a quick 5-min checkpoint.",
+          "copy": "5-minute checkpoint call."
+        },
+        {
+          "id": "call4",
+          "type": "Call",
+          "label": "Call 4",
+          "primary_objection": "Need clarity on scope; position as a scope/alignment touchpoint.",
+          "copy": "Next call step."
+        }
+      ]
+    },
+    {
+      "key": "VI",
+      "title": "LinkedIn 2 \u00b7 Follow-up",
+      "description": "Choose a short LI follow-up message.",
+      "options": [
+        {
+          "id": "li2_opt1",
+          "type": "LinkedIn",
+          "label": "LI Follow-up 1",
+          "primary_objection": "Haven\u2019t seen proof; offer to share 1\u20132 quick examples on call.",
+          "copy": "Hi {{first_name}},\nWanted to follow up on my connection request. I work with JBS Dev, a US-based engineering team helping financial institutions modernize core systems, automate workflows, and integrate AI to improve accuracy and speed.\nWould it make sense to discuss what your team is focused on this quarter and see where we might add value?"
+        },
+        {
+          "id": "li2_opt2",
+          "type": "LinkedIn",
+          "label": "LI Follow-up 2",
+          "primary_objection": "Unsure of fit; invite priorities first, then share relevant parallels.",
+          "copy": "Hi {{first_name}},\nFollowing up to share a bit of context. We help banks and finance groups streamline legacy systems and build custom data or AI platforms that enhance lending, reporting, and compliance processes.\nCurious to learn what your current priorities are and whether it\u2019d be useful to talk through how others are approaching similar goals."
+        },
+        {
+          "id": "li2_opt3",
+          "type": "LinkedIn",
+          "label": "LI Follow-up 3",
+          "primary_objection": "Overloaded calendar; position as a quick idea exchange with outcomes.",
+          "copy": "Hi {{first_name}},\nReaching out again to see if it\u2019d be helpful to share a few examples of recent projects we\u2019ve done with banking and insurance clients, from AI-driven credit automation to secure data modernization.\nWould a quick chat next week be worth it to explore what your team\u2019s working on?"
+        }
+      ]
+    }
+  ]
+}
